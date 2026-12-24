@@ -7,7 +7,7 @@
 <p align="center">Grátis · 27 MB · Android 7 ou mais novo</p>
 <p align="center"><a href="https://playgama.ai/play/7k7ubumxurl2ol">🎮 Ou jogue agora no navegador, sem instalar</a></p>
 
-<p align="center"><img src="imagens/tela1.jpg" width="24%" alt="Menu"> <img src="imagens/tela2.jpg" width="24%" alt="Caverna de gelo"> <img src="imagens/tela3.jpg" width="24%" alt="Fortaleza de lava"> <img src="imagens/tela4.jpg" width="24%" alt="Chefe dragão"></p>
+<p align="center"><img src="imagens/tela1.jpg" width="24%" alt="Mapa das fases"> <img src="imagens/tela2.jpg" width="24%" alt="Caverna de gelo"> <img src="imagens/tela3.jpg" width="24%" alt="Fortaleza de lava"> <img src="imagens/tela4.jpg" width="24%" alt="Chefe dragão"></p>
 
 ## O jogo
 - 12.000 fases e 18 cenários
