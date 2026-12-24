@@ -3,7 +3,7 @@
 <h1 align="center">FreezBee 🐝❄️</h1>
 <p align="center">O inverno congelou a colmeia. Liberte-a!<br><i>Winter froze the hive. Set it free!</i></p>
 
-<h2 align="center"><a href="https://github.com/oiinunber-commits/freezbee-app/releases/download/app/FreezBee.apk">📲 BAIXAR PARA ANDROID / DOWNLOAD</a></h2>
+<h2 align="center"><a href="https://github.com/oiinunber-commits/freezbee-app/raw/main/FreezBee.apk">📲 BAIXAR PARA ANDROID / DOWNLOAD</a></h2>
 <p align="center">Grátis · 27 MB · Android 7 ou mais novo</p>
 <p align="center"><a href="https://playgama.ai/play/7k7ubumxurl2ol">🎮 Ou jogue agora no navegador, sem instalar</a></p>
 
