@@ -13,6 +13,7 @@
 - 12.000 fases e 18 cenários
 - 10 chefões, cada um com seu ataque
 - Abelhas, ajudantes, missões e roleta da sorte
+- Entre com o Google para não perder o progresso (opcional)
 - Português, inglês e espanhol
 
 ## Como instalar
@@ -20,5 +21,7 @@
 2. Abra o arquivo **FreezBee.apk**.
 3. Se o celular pedir, permita instalar apps desta fonte.
 4. Toque em **Instalar**.
+
+[Política de privacidade](PRIVACIDADE.md)
 
 Esta é uma **versão de teste**, com anúncios de teste do Google. Quando o jogo sair na Play Store, pode ser preciso desinstalar esta versão antes.
